@@ -1,0 +1,1 @@
+peepoHungry is a Yelp clone. It is an application that provides crowd-sourced reviews and rating for various businesses, including restaurants, bars and cafes. 
