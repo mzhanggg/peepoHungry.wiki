@@ -1,4 +1,4 @@
 Welcome to the peepoHungry wiki!
 
-[Features](features)
-[Schema](schema)
+- [Features](features)
+- [Schema](schema)
