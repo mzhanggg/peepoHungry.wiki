@@ -1,4 +1,4 @@
-`users`
+# `users`
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -17,7 +17,7 @@
 - index on `session_token, unique: true`
 - `has many reviews`
 
-`businesses`
+# `businesses`
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -37,7 +37,7 @@
 
 - `has many reviews`
 
-`reviews`
+# `reviews`
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
