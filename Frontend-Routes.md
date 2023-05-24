@@ -1,0 +1,13 @@
++ `/`
+    + `splash`
++ `/login`
+    + `sessionForm`
++ `/signup`
+    + `sessionForm`
++ `/biz/:business_id`
+    + `businessProfileComponent`
+    + `reviewsForm`
+    + `reviewsComponent`
++ `search`
+    + `mapComponent`
+    + `searchPageComponent`
