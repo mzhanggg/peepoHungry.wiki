@@ -43,6 +43,7 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `body`            | text      | not null                       |
+| `rating`          | integer   | not null                       |
 | `user_id`         | integer   | not null, foreign key, indexed |
 | `business_id`     | integer   | not null, foreign key, indexed |
 | `created_at`      | datetime  | not null                       |
@@ -50,6 +51,6 @@
 
 - `user_id` references `users`
 - `business_id` references `businesses`
-- index on `[user_id, business_id], unqique: true` 
+- index on `[user_id, business_id], unique: true` 
 - `belongs to user`
 - `belongs to business`
