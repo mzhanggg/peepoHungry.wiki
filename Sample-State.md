@@ -27,7 +27,7 @@
         name: "Krusty Krab",
         city: "NYC",
         state: "NY"
-      }
+      },
     
       reviews: {
         5: {
@@ -53,10 +53,12 @@
     loading: true/false,
     modal: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"],
   },
+
   session: { currentUserId: 25 }
 } 
 ```
