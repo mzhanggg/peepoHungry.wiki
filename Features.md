@@ -17,6 +17,8 @@ peepoHungry is a Yelp clone. It is an application that provides crowd-sourced re
 
 ## 5. Reviews/Ratings (2-3 days)
 - Users can rate and review businesses with CRUD functionality 
+- Uses can read reviews/rating left by other users
+- Logged in users can write/edit their own reviews/ratings for the business 
 
 ## 6. Google Maps (1 day)
 - Users are able to see the location of the currently viewed business via Google Maps API
