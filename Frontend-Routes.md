@@ -1,6 +1,6 @@
 + `/`
     + `splash`
-    +  `businessIndex`
+    +  `businessIndexComponent`
 + `/login`
     + `sessionForm`
 + `/signup`
