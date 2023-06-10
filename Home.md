@@ -1,6 +1,6 @@
 Welcome to the peepoHungry wiki!
 
-[Live Link!](https://mzhanggg.github.io/peepoHungry/)
+[Live Link!](https://peepohungry.onrender.com/)
 - [Features](features)
 - [Schema](schema)
 - [Sample State](Sample-State)
